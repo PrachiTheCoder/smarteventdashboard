@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>smart Event Dashboard</title>
+    <style>
+         *{
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+    body{
+        margin:0;
+        background: linear-gradient();
+        padding:30px;
+    }
+    h1{
+        text-align:center;
+        color:#5dd4c1;
+        margin: bottom 30px;
+}
+.container{display:grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap:30px;
+    max-width:1100px;
+    margin:auto;
+
+}
+.card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .card h2 {
+      color: #6c7ae0;
+      margin-bottom: 15px;
+ {
+      display: block;
+      margin: 10px 0 5px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+
+    textarea {
+      resize: none;
+      height: 70px;
+    }
+ button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 15px;
+      background: linear-gradient(to right, #4cc9f0, #5dd4c1);
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-size: 15px;
+      cursor: pointer;
+    }
+ .dom-card {
+      max-width: 1100px;
+      margin: 30px auto 0;
+    }
+
+    .key-box {
+      background: #f4f4f4;
+      border-radius: 6px;
+      padding: 10px;
+      margin-top: 10px;
+      border: 1px solid #ddd;
+    }
+    </style>
+</head>
+<body>
+    <h1>smart event dashboard</h1>
+    <div class="container">
+        <div class="card"></div>
+    <form>
+
+     <h1>Add New Event</h1>
+    <h3>Event title:</h3><br>
+    <input type="text" name="Event title" id="Event title"><br>
+    <h4>Event date:</h4><br>
+    <label Event date:></label>
+    <input type="Date"><br>
+    <h5>category:</h5>
+    <label Category:></label>
+    <select>
+		<option >conference</option>
+		<option >general</option>
+		<option>st</option>
+	</select><br>
+
+    <lable>description:</lable><br>
+    <textarea placeholder="Enter event description"></textarea>
+    <div class="card dom-card"></div>
+    <h2>DOM Manipulation Demo</h2>
+    <div class="key-box" id="keyDisplay"></div>
+
+<input type="submit">
+
+</div>
+</form>
+</body>
+</html>
+<script>
+ document.querySelector("form").addEventListener("submit",getevent);
+ function getevent() {
+      e.preventDefault();
+      let title= document.getElementById("eventtitle").value;
+      let date= document.getElementById("eventeventdate").value;
+      let category= document.getElementById("eventcategory").value;
+      let description= document.getElementById("eventdescription").value;
+      if (title.value===""|| date.value===""|| description.value===""){
+
+        alert("please filll all field");
+        return;
+      }
+      createEvent(
+      title.value,
+      date.value,
+      description.value);
+      title.value=""
+      date.value=""
+      description.value=""
+
+ }); 
+form.reset();
+const keyOutput= document.getElementById("keyOutput");
+document.addEventListener("keydown",function(e){
+
+});
+
+ 
+ 
+
+
+
+
+
+
+
+</script>
